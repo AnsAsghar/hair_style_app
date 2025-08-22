@@ -1,0 +1,328 @@
+{
+  "@@locale": "en",
+  "appTitle": "Hair Style App",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "captureTitle": "Add a photo",
+  "@captureTitle": {
+    "description": "Title for the photo capture screen"
+  },
+  
+  "takePhoto": "Take photo",
+  "@takePhoto": {
+    "description": "Button to take a photo with camera"
+  },
+  
+  "chooseFromGallery": "Choose from gallery",
+  "@chooseFromGallery": {
+    "description": "Button to select photo from gallery"
+  },
+  
+  "addSideView": "+ Add side view (optional)",
+  "@addSideView": {
+    "description": "Button to add an optional side view photo"
+  },
+  
+  "continueButton": "Continue",
+  "@continueButton": {
+    "description": "Continue button"
+  },
+  
+  "previewTitle": "Preview a new hairstyle",
+  "@previewTitle": {
+    "description": "Title for the preview screen"
+  },
+  
+  "browsePresets": "Browse Presets",
+  "@browsePresets": {
+    "description": "Tooltip for presets button"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings label"
+  },
+  
+  "controls": "Controls",
+  "@controls": {
+    "description": "Controls button label"
+  },
+  
+  "hairstyles": "Hairstyles",
+  "@hairstyles": {
+    "description": "Section title for hairstyle selection"
+  },
+  
+  "hqRender": "HQ Render",
+  "@hqRender": {
+    "description": "High quality render button"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button"
+  },
+  
+  "height": "Height",
+  "@height": {
+    "description": "Height slider label"
+  },
+  
+  "heightDescription": "Adjust how high the fade climbs",
+  "@heightDescription": {
+    "description": "Description for height slider"
+  },
+  
+  "contrast": "Contrast",
+  "@contrast": {
+    "description": "Contrast slider label"
+  },
+  
+  "contrastDescription": "Increase contrast between clipper guard steps",
+  "@contrastDescription": {
+    "description": "Description for contrast slider"
+  },
+  
+  "smoothness": "Smoothness",
+  "@smoothness": {
+    "description": "Smoothness slider label"
+  },
+  
+  "smoothnessDescription": "Blend between guard steps",
+  "@smoothnessDescription": {
+    "description": "Description for smoothness slider"
+  },
+  
+  "lineupTitle": "Line-up (sharp edges)",
+  "@lineupTitle": {
+    "description": "Line-up toggle title"
+  },
+  
+  "lineupDescription": "Defines a sharper hairline/edges",
+  "@lineupDescription": {
+    "description": "Description for line-up toggle"
+  },
+  
+  "emphasiseSideTitle": "Emphasise side fade",
+  "@emphasiseSideTitle": {
+    "description": "Side emphasis toggle title"
+  },
+  
+  "emphasiseSideDescription": "Boost the side fade visibility",
+  "@emphasiseSideDescription": {
+    "description": "Description for side emphasis toggle"
+  },
+  
+  "reset": "Reset",
+  "@reset": {
+    "description": "Reset button"
+  },
+  
+  "apply": "Apply",
+  "@apply": {
+    "description": "Apply button"
+  },
+  
+  "actualModels": "Actual Models",
+  "@actualModels": {
+    "description": "Title for presets screen"
+  },
+  
+  "filters": "Filters",
+  "@filters": {
+    "description": "Filters section title"
+  },
+  
+  "popular": "Popular",
+  "@popular": {
+    "description": "Popular filter chip"
+  },
+  
+  "straight": "Straight",
+  "@straight": {
+    "description": "Straight hair texture"
+  },
+  
+  "wavy": "Wavy",
+  "@wavy": {
+    "description": "Wavy hair texture"
+  },
+  
+  "curly": "Curly",
+  "@curly": {
+    "description": "Curly hair texture"
+  },
+  
+  "presetApplied": "Preset \"{presetName}\" applied",
+  "@presetApplied": {
+    "description": "Message shown when preset is applied",
+    "placeholders": {
+      "presetName": {
+        "type": "String",
+        "example": "Low Fade + Clean Cut"
+      }
+    }
+  },
+  
+  "renderInHQ": "Render in HQ",
+  "@renderInHQ": {
+    "description": "HQ render sheet title"
+  },
+  
+  "quality": "Quality",
+  "@quality": {
+    "description": "Quality selector label"
+  },
+  
+  "renderNow": "Render now",
+  "@renderNow": {
+    "description": "Render button"
+  },
+  
+  "whatChangesUploaded": "What changes are uploaded?",
+  "@whatChangesUploaded": {
+    "description": "Info button text"
+  },
+  
+  "uploadDescription": "We upload your photo and a hair-only mask to OpenAI Images Edit API",
+  "@uploadDescription": {
+    "description": "Description of what gets uploaded"
+  },
+  
+  "hqResult": "HQ Result",
+  "@hqResult": {
+    "description": "HQ result screen title"
+  },
+  
+  "before": "BEFORE",
+  "@before": {
+    "description": "Before label in result scrubber"
+  },
+  
+  "after": "AFTER",
+  "@after": {
+    "description": "After label in result scrubber"
+  },
+  
+  "looksGood": "Looks good?",
+  "@looksGood": {
+    "description": "Feedback prompt"
+  },
+  
+  "watermark": "Watermark",
+  "@watermark": {
+    "description": "Watermark toggle label"
+  },
+  
+  "watermarkDescription": "Add app watermark to saved image",
+  "@watermarkDescription": {
+    "description": "Watermark toggle description"
+  },
+  
+  "share": "Share",
+  "@share": {
+    "description": "Share button"
+  },
+  
+  "tryAnother": "Try another",
+  "@tryAnother": {
+    "description": "Try another button"
+  },
+  
+  "barberCard": "Barber Card",
+  "@barberCard": {
+    "description": "Barber card button/title"
+  },
+  
+  "privacyAndData": "Privacy & Data",
+  "@privacyAndData": {
+    "description": "Privacy section title"
+  },
+  
+  "preferences": "Preferences",
+  "@preferences": {
+    "description": "Preferences section title"
+  },
+  
+  "about": "About",
+  "@about": {
+    "description": "About section title"
+  },
+  
+  "hapticFeedback": "Haptic Feedback",
+  "@hapticFeedback": {
+    "description": "Haptic feedback setting title"
+  },
+  
+  "hapticDescription": "Vibration on interactions",
+  "@hapticDescription": {
+    "description": "Haptic feedback description"
+  },
+  
+  "units": "Units",
+  "@units": {
+    "description": "Units setting title"
+  },
+  
+  "metric": "Metric (cm, mm)",
+  "@metric": {
+    "description": "Metric units description"
+  },
+  
+  "imperial": "Imperial (inches)",
+  "@imperial": {
+    "description": "Imperial units description"
+  },
+  
+  "deleteMyData": "Delete My Data",
+  "@deleteMyData": {
+    "description": "Delete data setting title"
+  },
+  
+  "deleteDataDescription": "Remove all local preferences and cached data",
+  "@deleteDataDescription": {
+    "description": "Delete data description"
+  },
+  
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy title"
+  },
+  
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service title"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button"
+  },
+  
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button"
+  },
+  
+  "close": "Close",
+  "@close": {
+    "description": "Close button"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Generic error label"
+  },
+  
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  }
+}

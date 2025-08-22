@@ -1,0 +1,33 @@
+name: flutter-ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - name: Pub get
+        run: flutter pub get
+        working-directory: hairstyle_app
+      - name: Analyze
+        run: flutter analyze
+        working-directory: hairstyle_app
+      - name: Generate localizations
+        run: flutter gen-l10n
+        working-directory: hairstyle_app
+      - name: Generate code
+        run: flutter pub run build_runner build --delete-conflicting-outputs
+        working-directory: hairstyle_app
+      - name: Test
+        run: flutter test -r expanded --coverage
+        working-directory: hairstyle_app
+      - name: Upload coverage
+        uses: codecov/codecov-action@v3
+        with:
+          files: hairstyle_app/coverage/lcov.info
+
+
